@@ -14,7 +14,7 @@ Welcome to the Tech-Writing wiki!
 
 <div align="left">
              <a href="https://www.youtube.com/watch?v=OkXJdgqdLfs&t=30s">
-                         <img src="https://img.youtube.com/vi/v=OkXJdgqdLfs&t=30s/o.jpg"style="width:100%;">
+                         <img src="https://img.youtube.com/vi/v=OkXJdgqdLfs&t=30s/0.jpg"style="width:100%;">
              <a/>
 </div>
 
