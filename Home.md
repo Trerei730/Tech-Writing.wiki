@@ -13,9 +13,9 @@ Welcome to the Tech-Writing wiki!
 [Alligators](Swamps-Alligators)
 
 <div align="left">
-       <a href="https://www.youtube.com/watch?v=OkXJdgqdLfs&t=30s">
-            <img src="https://img.youtube.com/vi/v=OkXJdgqdLfs&t=30s">
-                 <a/>
+             <a href="https://www.youtube.com/watch?v=OkXJdgqdLfs&t=30s">
+                         <img src="https://img.youtube.com/vi/v=OkXJdgqdLfs&t=30s">
+             <a/>
 </div>
 
 
