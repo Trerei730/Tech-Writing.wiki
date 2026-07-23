@@ -14,6 +14,6 @@ Welcome to the Tech-Writing wiki!
 
 <div align="left">
              <a href=https://www.youtube.com/watch?v=TWKU7GW5-yw">
-                        <img src=https://www.youtube.com/vi/TWKU7GW5-yw/o.jpg"style="width:100%;">
+                        <img src=https://www.youtube.com/[![Alt Text](IMAGE_URL)]vi/TWKU7GW5-yw/="width:100%;">
              </a>
 </div>
