@@ -13,10 +13,7 @@ Welcome to the Tech-Writing wiki!
 [Alligators](Swamps-Alligators)
 
 <div align="left">
-             <a href="https://www.youtube.com/watch?v=OkXJdgqdLfs&t=30s">
-                         <img src="https://img.youtube.com/vi/v=OkXJdgqdLfs&t=30s/0.jpg"style="width:100%;">
-             <a/>
+             <a href=https://www.youtube.com/watch?v=TWKU7GW5-yw">
+                        <img src=https://www.youtube.com/vi/TWKU7GW5-yw/o.jpg"style="width:100%;">
+             </a>
 </div>
-
-
-
